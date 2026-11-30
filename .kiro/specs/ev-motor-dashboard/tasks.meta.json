@@ -1,0 +1,1439 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Setup proyek Gradle, struktur paket, dan manifest": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049092501
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049133304
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049377424
+      }
+    ],
+    "2.1 Buat model data domain": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049093858
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049458782
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049587622
+      }
+    ],
+    "2.2 Implementasikan `TelemetryParser`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049094049
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049598564
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049780422
+      }
+    ],
+    "2.3 Implementasikan `TelemetrySerializer`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049094230
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049598833
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049782495
+      }
+    ],
+    "2.4 Tulis property test round-trip serialize lalu parse": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049094366
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050021837
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050196682
+      }
+    ],
+    "2.5 Tulis property test parse stabil melalui serialisasi": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049094510
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050022838
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050198197
+      }
+    ],
+    "2.6 Tulis property test field hilang memakai nilai sebelumnya": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049094684
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050023977
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050199316
+      }
+    ],
+    "2.7 Tulis property test field tak dikenal diabaikan": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049094873
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050025534
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050199662
+      }
+    ],
+    "2.8 Tulis property test parser tidak pernah melempar exception": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049095191
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050026118
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050200812
+      }
+    ],
+    "2.9 Tulis unit test kasus error parser": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049095536
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050206857
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050339322
+      }
+    ],
+    "3.1 Implementasikan `FrameAssembler`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049095867
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049599603
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049782876
+      }
+    ],
+    "3.2 Tulis property test frame assembler lintas fragmentasi": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049096202
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050207763
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050341208
+      }
+    ],
+    "3.3 Tulis unit test overflow buffer": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049096571
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050209435
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050338760
+      }
+    ],
+    "4.1 Implementasikan `OdometerCalculator`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049096953
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049601004
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049783795
+      }
+    ],
+    "4.2 Tulis property test akumulasi odometer v×Δt": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049097355
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050210363
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050337006
+      }
+    ],
+    "4.3 Tulis property test odometer tidak pernah berkurang": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049098141
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050211495
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050339829
+      }
+    ],
+    "4.4 Implementasikan `RpmSegmentMapper` dan `RpmAngleMapper`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049098507
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049601787
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049784103
+      }
+    ],
+    "4.5 Tulis property test pemetaan segmen RPM": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049098838
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050347447
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050483287
+      }
+    ],
+    "4.6 Tulis property test sudut jarum RPM": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049099140
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050348935
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050482786
+      }
+    ],
+    "4.7 Implementasikan `AlertEvaluator`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049099458
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049794357
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049895870
+      }
+    ],
+    "4.8 Tulis property test histeresis Shift_Alert": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049099732
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050350140
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050484235
+      }
+    ],
+    "4.9 Tulis property test histeresis Low_Energy_Alert": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049099904
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050350885
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050482164
+      }
+    ],
+    "4.10 Implementasikan `RidingStyleClassifier` dan pelacak input": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049100313
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049795503
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049895516
+      }
+    ],
+    "4.11 Tulis property test klasifikasi gaya berkendara": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049100590
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050351276
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050480310
+      }
+    ],
+    "4.12 Implementasikan `ServiceReminderCalculator`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049100864
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049796698
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049897897
+      }
+    ],
+    "4.13 Tulis property test sisa jarak servis": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049101250
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050490657
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050608492
+      }
+    ],
+    "4.14 Implementasikan `BackoffPolicy`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049101497
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049797316
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049897471
+      }
+    ],
+    "4.15 Tulis property test backoff reconnect": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049101853
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050492010
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050609796
+      }
+    ],
+    "4.16 Implementasikan `DataSourceSelector`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049102189
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049798024
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049895144
+      }
+    ],
+    "4.17 Tulis property test pemilihan Data_Source": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049102603
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050492739
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050610307
+      }
+    ],
+    "5.1 Implementasikan `ThemeSelector`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049102891
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049904461
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050015348
+      }
+    ],
+    "5.2 Tulis property test pemilihan tema": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049103132
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050494204
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050611601
+      }
+    ],
+    "5.3 Tulis property test varian Day/Night berbasis waktu": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049103570
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050494396
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050612457
+      }
+    ],
+    "5.4 Tulis unit test sumber SYSTEM, LIGHT_SENSOR, dan manual": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049103869
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050618725
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050793650
+      }
+    ],
+    "5.5 Implementasikan `SettingsValidator`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049104102
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049904800
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050015681
+      }
+    ],
+    "5.6 Tulis property test validasi konfigurasi RPM": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049104420
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050620095
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050794069
+      }
+    ],
+    "5.7 Tulis property test validasi odometer awal": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049104852
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050620353
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050795714
+      }
+    ],
+    "6. Checkpoint - Pastikan seluruh test domain lulus": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049105262
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050801847
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051156618
+      }
+    ],
+    "7.1 Implementasikan `SettingsStore` berbasis DataStore Preferences": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049105654
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051164816
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051625877
+      }
+    ],
+    "7.2 Tulis property test round-trip penyimpanan pengaturan": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049106053
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051862846
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052213990
+      }
+    ],
+    "7.3 Tulis unit test data rusak dan default Vehicle_Mode": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049106365
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052228051
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052409362
+      }
+    ],
+    "7.4 Implementasikan `SimulationEngine`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049106677
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051165032
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051628238
+      }
+    ],
+    "7.5 Tulis property test frame simulasi dalam rentang valid": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049107068
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052228936
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052410063
+      }
+    ],
+    "8.1 Implementasikan pemindaian dan koneksi BLE": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049107335
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051166556
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051628553
+      }
+    ],
+    "8.2 Tambahkan auto-reconnect dan disconnect manual pada `BleManager`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049107696
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051859758
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052215497
+      }
+    ],
+    "8.3 Tulis integration test BLE dengan fake GATT": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049107996
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052416236
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052678179
+      }
+    ],
+    "9.1 Implementasikan `TelemetryRepository`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049108211
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052417190
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052676206
+      }
+    ],
+    "9.2 Implementasikan `OdometerService`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049108579
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052684436
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052888140
+      }
+    ],
+    "9.3 Tulis unit test repositori dan layanan odometer": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049108972
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052894364
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053203156
+      }
+    ],
+    "10.1 Implementasikan `ClockProvider` dan `AmbientLightProvider`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049109334
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051167209
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051629688
+      }
+    ],
+    "10.2 Implementasikan `MotionSensorService`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049109695
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051859974
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052218173
+      }
+    ],
+    "10.3 Implementasikan `MediaController`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049110085
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051167380
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051630020
+      }
+    ],
+    "10.4 Implementasikan `MapProvider` dan `LocationProvider`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049110447
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051642064
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051849570
+      }
+    ],
+    "10.5 Implementasikan `PermissionManager`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049110801
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051860773
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052217980
+      }
+    ],
+    "10.6 Implementasikan `AlertManager`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049111125
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051642433
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051850462
+      }
+    ],
+    "10.7 Tulis unit test layanan platform murni": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049111365
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052418538
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052675025
+      }
+    ],
+    "11. Checkpoint - Pastikan seluruh test lapisan data lulus": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049111740
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053209409
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053708636
+      }
+    ],
+    "12.1 Implementasikan `ThemeConfig`, palet tema, dan `ThemeManager`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049112161
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796051862177
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052216294
+      }
+    ],
+    "12.2 Tulis unit test rasio kontras tema": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049112353
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052419165
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052678653
+      }
+    ],
+    "13.1 Buat `SpeedDisplay`, `DataSourceBadge`, dan `ConnectionStateBadge`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049112571
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053714432
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054019566
+      }
+    ],
+    "13.2 Buat `RpmGauge`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049112906
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053715846
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054020931
+      }
+    ],
+    "13.3 Buat `RpmBarMeter`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049113244
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053717863
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054023027
+      }
+    ],
+    "13.4 Buat `IndicatorPanel` dan `EnergyIndicator`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049113484
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053718232
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054023348
+      }
+    ],
+    "13.5 Buat `ClockWidget`, `OdometerView`, `RidingStyleIndicator`, dan `ServiceReminderBadge`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049113775
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053719980
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054023658
+      }
+    ],
+    "13.6 Buat `MediaControllerBar` dan `LeanAngleWidget`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049114144
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054029315
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054268964
+      }
+    ],
+    "13.7 Buat `MiniMapPanel`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049114395
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054029913
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054269788
+      }
+    ],
+    "13.8 Tulis Compose UI test komponen dashboard": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049114729
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054283214
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054652706
+      }
+    ],
+    "14.1 Implementasikan `DashboardViewModel`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049115105
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054283511
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054654198
+      }
+    ],
+    "14.2 Implementasikan `LayoutManager` dan `DashboardScreen`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049115435
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054662651
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055286093
+      }
+    ],
+    "14.3 Implementasikan `SettingsViewModel` dan `SettingsScreen`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049115614
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054664150
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055286454
+      }
+    ],
+    "14.4 Tulis unit test ViewModel": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049115982
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055293717
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055752177
+      }
+    ],
+    "14.5 Tulis Compose UI test tata letak responsif": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049116349
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055295359
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055753087
+      }
+    ],
+    "15.1 Implementasikan `AppContainer` dan `ViewModelProvider.Factory`": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049116635
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055295592
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055751375
+      }
+    ],
+    "15.2 Implementasikan `MainActivity` dan navigasi": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049117022
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055758744
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055967711
+      }
+    ],
+    "15.3 Tulis smoke test manifest dan integrasi": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049117433
+      },
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055972836
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056020242
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056059739
+      }
+    ],
+    "16. Checkpoint - Pastikan seluruh test lulus dan `gradlew assembleDebug` berhasil": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049117808
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056064307
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056140357
+      }
+    ],
+    "17.1 Tulis README struktur proyek dan langkah build": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049118163
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056147109
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056213581
+      }
+    ],
+    "17.2 Tambahkan acuan firmware ESP32 di README": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049118505
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056218290
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056273541
+      }
+    ],
+    "18. Final checkpoint - Pastikan seluruh test lulus": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796049118938
+      },
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056274753
+      }
+    ],
+    "2. Model domain, parser, dan serializer telemetri": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050339635
+      }
+    ],
+    "3. Frame assembler BLE": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050341533
+      }
+    ],
+    "4. Logika perhitungan domain": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050611004
+      }
+    ],
+    "5. Pemilihan tema dan validasi pengaturan": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796050795929
+      }
+    ],
+    "7. Penyimpanan pengaturan dan simulasi": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052410237
+      }
+    ],
+    "10. Layanan platform pendukung": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052675377
+      }
+    ],
+    "8. BLE manager": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052678346
+      }
+    ],
+    "12. Sistem tema Compose": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796052678882
+      }
+    ],
+    "9. Repositori telemetri dan layanan odometer": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796053203369
+      }
+    ],
+    "13. Komponen UI dashboard": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796054652895
+      }
+    ],
+    "14. ViewModel dan layar": [
+      {
+        "executionId": "b5153cb7-af02-413c-b066-cbd36245d0eb",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796055753342
+      }
+    ],
+    "15. Wiring aplikasi": [
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056060038
+      }
+    ],
+    "17. Dokumentasi README": [
+      {
+        "executionId": "bd957792-3d4f-455a-be53-48e185941b6f",
+        "chatSessionId": "sess_a4b0d64b-9332-4029-9f90-d24210b47efa",
+        "timestamp": 1796056273754
+      }
+    ]
+  }
+}

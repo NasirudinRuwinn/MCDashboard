@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder launcher icon: dark circle with a cyan gauge arc. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FF0A0E14"
+        android:pathData="M54,4a50,50 0,1 1,0 100a50,50 0,1 1,0 -100z" />
+    <path
+        android:strokeColor="#FF00E5FF"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:pathData="M24,70A32,32 0,1 1,84 70" />
+    <path
+        android:strokeColor="#FFFF4081"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M54,62L72,40" />
+</vector>
