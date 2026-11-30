@@ -268,7 +268,7 @@ class SettingsViewModel(
      */
     override fun selectVehicleMode(mode: VehicleMode) {
         drafts.update { it.copy(rpmMax = null, redlineRpm = null, shiftRpm = null, rpmError = null) }
-        persist { settingsStore.setVehicleMode(mode) }
+        viewModelScope.launch { persist { settingsStore.setVehicleMode(mode) } }
     }
 
     override fun onRpmMaxChange(text: String) =

@@ -1,5 +1,4 @@
 package com.nsr.evdashboard
-package com.nsr.evdashboard
 
 import android.util.Log
 import com.nsr.evdashboard.data.sensor.MotionSensorService
